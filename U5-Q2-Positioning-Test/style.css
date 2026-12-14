@@ -1,0 +1,25 @@
+#map {
+}
+#treasure {
+  background-image:url(treasure.png);
+  width:1000px;
+  height:1000px;
+  position:absolute;
+  background-repeat:no-repeat;
+}
+
+ul {
+  width:200px;
+  padding:10px;
+  position:fixed;
+  top:0;
+  right:0;
+}
+
+b {
+  color:red;
+  font-weight:bold;
+}
+body {
+  background-color:#fff;
+}
