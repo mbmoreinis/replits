@@ -1,0 +1,71 @@
+html {
+  height: 100%;
+  width: 100%;
+  font-family:Lato;
+  color:#6d6d6d;
+}
+
+#wallet-history {
+  border-left:12px solid #FF594B;
+  padding:5px 0px 5px 30px;
+}
+
+h2 {
+  margin-top:0px;
+  font-weight:100;
+}
+
+#access-code {
+  padding-left:20px;
+  border:8px solid #ccc;
+  width:325px;
+}
+
+p {
+  font-size:13px;
+  color:#888;
+  margin-top:-5px;
+}
+
+h6 {
+  color:#777;
+  margin-bottom: 4px;
+  margin-top:0px;
+  font-family:tahoma;
+}
+
+#inputs {
+
+}
+
+input {
+  width:38px;
+  height:20px;
+  text-align:center;
+  margin-right:8px;
+  border:1px solid #ccc;
+  color:#777;
+  font-size:8pt;
+}
+
+button {
+  margin-top:10px;
+  margin-bottom:15px;
+  padding:5px 10px;
+  color:#545454;
+  font-size:8pt;
+  font-weight:bold;
+}
+
+img {
+  width:400px;
+}
+
+#orig {
+  margin:0 auto;
+  display:block;
+}
+
+td {
+  border-bottom:1px dashed black;
+}
