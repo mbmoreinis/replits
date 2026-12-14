@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>RPG Game</title>
+  <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+  <div id="board">
+    <div id="classInfo"></div>
+    <h2 id= "h2">To play click the start your adventure button</h2>
+    <div id="classPic" class="box"></div>
+    <div class="buttons-container">
+      <button id="play" onclick = "setup();">Start your adventure</button>
+      <div id="classButtons">
+        <button id="knight" onclick="classConstructor('knight')">Knight</button>
+        <button id="holy_knight" onclick="classConstructor('holy_knight')">Holy Knight</button>
+        <button id="thief" onclick="classConstructor('thief')">Thief</button>
+        <button id="criminal" onclick="classConstructor(criminal)">Criminal</button>
+        <button id="cult" onclick="classConstructor('cult')">Cult</button>
+        <button id="assassin" onclick="classConstructor('Assassin')">Assassin</button>
+        <button id="rogue" onclick="classConstructor('rogue')">Rogue</button>
+        <button id ="melee" onclick="runMelee()">Test melee</button>
+      </div>
+      <div id="monsterButtons" style="display:none;">
+        <h3>Choose a Monster to Fight:</h3>
+        <button onclick="startBattle('Goblin')">Goblin</button>
+        <button onclick="startBattle('Dragon')">Dragon</button>
+        <button onclick="startBattle('Skeleton')">Skeleton</button>
+      </div>
+      <div id="monsterInfo"></div>
+      <div id="playerActions" style="display:none;">
+        <button onclick="takeTurn('attack')">Attack</button>
+        <button onclick="takeTurn('dodge')">Dodge</button>
+        <button onclick="takeTurn('run')">Run</button>
+        <p id="actionInfo">It's your turn. Choose an action.</p>
+      </div>
+      <button id="marketplaceButton" onclick="goToMarketplace()">Go to Marketplace</button>
+    </div>
+  </div>
+
+  <script src="constructor.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

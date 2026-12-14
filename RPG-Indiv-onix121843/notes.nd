@@ -1,0 +1,58 @@
+const Borealis = {
+name:"Borealis"
+class:knight
+health:1200,
+strenght:150,
+xp: 0;
+}
+const Raikiri = {
+name:"Raikiri"
+class:holy_knight
+health:2250,
+strenght:350,
+xp: 0;
+}
+const aurora = {
+name:"aurora"
+class:theif
+health:1000,
+strenght:150,
+xp: 0;
+}
+const itachi = {
+name:"itachi"
+class:assasin
+health:2007,
+strenght:8000,
+xp: 0;
+}
+const ace = {
+name:"ace"
+class:criminal
+health:750,
+strenght:200,
+xp: 0;
+}
+const arlo = {
+name:"arlo"
+class:cult
+health:100,
+strenght:5,
+xp: 0;
+}
+const luna = {
+name:"luna"
+class:mage
+health:1000,
+strenght:600,
+xp: 0;
+}
+const kirito = {
+name:"kirito"
+class:rogue
+health:8000,
+strenght:3000,
+xp: 0;
+}
+
+classpic.innerHTML = ()

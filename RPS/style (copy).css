@@ -1,0 +1,97 @@
+button {
+  color:white;
+  border: 1.5px solid white;
+}
+
+#header {
+  border: 1.5px solid black;
+  border-radius:17px;
+  height:98px;
+  text-align:center;
+}
+
+#board {
+  width:25%;
+  margin:auto;
+  margin-top:119px;
+}
+
+#wholegame {
+  width:500px;
+  height:400px;
+  background-color:#2b82d4; 
+}  
+
+#board img {
+  width:25%;
+  margin:auto;
+  margin-top:119px;
+}
+
+#balanceD{
+  background-color:#ccc;
+}
+
+button {
+  padding:5px 10px;
+  border-radius:10px;
+  background-color:black;
+  color:white;
+  border: 1.5px solid white;
+}
+
+#bet{
+  position: absolute;
+  padding-right: 10px;
+  top: 8px;
+  right: 100px;
+}
+
+#roll{
+  font-size:40px;
+  color:#000000;
+  margin-top:-5px;
+  font-family:kirsty;
+}
+
+#bets, #logo, #title{
+  display: inline-block;
+  width: 90px;
+}
+
+#bets{
+  margin-right: 10px;
+  float:right;
+  margin-top:17px;
+}
+
+#logo{
+  margin-left: 10px;
+  float:left;
+   margin-top:10px;
+}
+
+#title{
+  width: 100px;
+  margin:auto;
+  margin-top:12px;
+}
+
+#bets input{ 
+  width: 83px;
+}
+
+#play{
+  margin:auto;
+  margin-top:220px;
+}
+
+#come{
+  margin:auto;
+  margin-top:220px;
+}
+
+#point{
+  margin:auto;
+  margin-top:220px;
+}
