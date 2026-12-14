@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Craps Kata</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <p id="roll">Play Craps! Click the button. </p>
+  <button id="play" onclick="playCraps();">Play Craps</button>
+  <button id="come" onclick="rollComeout();">Come Out</button>
+  <button id="point" onclick="rollPointroll();">Point Roll</button>
+  <div id="board">
+  
+  </div>
+
+  <div id ="fullgame">
+    <div id="top-row">
+
+      <div id ="moneymade" class="box">
+        <p>Possible Win</p>
+        <div id ="moneymadebox" class="inside-box">
+          <p>0</p>
+        </div>
+      </div> <!-- /moneymade -->
+      
+      <div id="moneyin" class="box">
+        <p>Money Bet</p>
+          <input type="text" id="moneyinbox" class="inside-box" value=0>
+      </div> <!-- /moneyin -->
+    
+      <div id ="moneywon" class="box">
+        <p>Money won/lost</p>
+        <div class="inside-box">
+          <p id="moneywon">0</p>
+        </div>
+      </div> <!-- /moneywon -->
+      
+    </div> <!-- /top-row -->
+    <div id="bottom-row">
+      
+      <div id ="bettype" class="box">
+        <p>What kind of bet</p>
+          <input type="text" id="bettypebox" class="inside-box">
+      </div> <!-- /bettypes -->
+      
+      <div id ="betodds" class="box">
+        <p>Bet odds</p>
+        <div class="inside-box">
+          <p>0%</p>
+        </div>
+      </div> <!-- /betodds -->
+      
+      <div id="dicebox" class="box">
+        <p>Your Roll:</p>
+        <div id ="dice1">
+          <p>1</p>
+        </div>
+        <div id ="dice2">
+          <p>2</p>
+        </div>
+      </div> <!-- /dicebox -->
+      
+    </div> <!-- /bottom-row -->
+  </div> <!-- /fullgame -->
+ 
+</body>
+  <script src="script.js"></script>
+</html>

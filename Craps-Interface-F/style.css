@@ -1,0 +1,93 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+
+button {
+  margin-bottom:20px;
+}
+#point, #come {
+  display:none;
+}
+
+#fullgame {
+  border: 3px solid black;
+  border-radius: 5px;
+  background-color: #99D3CC;
+  padding:20px 0 20px 20px;
+  width:570px;
+}
+
+#top-row, #bottom-row {
+}
+
+#bottom-row .box {
+  margin-top:20px;
+}
+
+.box {
+  display:inline-block;
+  margin-right:20px;
+  border:1px solid purple;
+  width:150px;
+  height:120px;
+  border: 2px solid black;
+  text-align: center;
+  box-sizing: border-box;
+  padding-top:10px;
+}
+
+.inside-box {
+  border: 1px solid black;
+  width: 100px;
+  height: 25px;
+  background-color: white;
+  margin-left: 5px;
+  margin:0 auto;
+}
+
+input.inside-box {
+  border-radius: 8px;
+}
+
+p {
+  margin-top: 0;
+  padding-top: 0;
+  font-size: 20px;
+}
+
+#moneyin {
+  width: 200px;
+  background-color: #E8E2C8;
+}
+
+input[type="text"] {
+  font-size:18px;
+  font-family:'Times New Roman', serif;
+}
+
+#moneyin input {
+  text-align:right;
+  padding-right:5px;
+}
+
+#dicebox {
+  width: 200px;
+  position:relative;
+}
+
+#dicebox p {
+  padding-bottom:0px;
+  margin-bottom:0px;
+}
+#dice1, #dice2 {
+  border: 1px solid black;
+  width: 65px;
+  height: 65px;
+  box-sizing:border-box;
+  background-color: white;
+  font-size: 22px;
+  text-align: center;
+  display:inline-block;
+  padding-top:20px;
+}
